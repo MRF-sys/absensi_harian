@@ -149,7 +149,7 @@
 
     <!-- HALAMAN HASIL ABSENSI -->
     <div id="dashboard-section">
-        <h2>Rekap Absensi Harian (Fingerprint)</h2>
+        <h2>Absensi Harian (Fingerprint)</h2>
         <div class="profile-box">
             <strong>NIK:</strong> <span id="disp-nik"></span><br>
             <strong>Nama:</strong> <span id="disp-nama"></span><br>
@@ -173,7 +173,7 @@
             </table>
         </div>
 
-        <button class="btn-logout" onclick="kembali()">Cari NIK Lain</button>
+        <button class="btn-logout" onclick="kembali()">Keluar / Cari NIK Lain</button>
     </div>
 </div>
 
@@ -192,7 +192,7 @@
         }
 
         if (!SCRIPT_URL || SCRIPT_URL === "TEMPEL_URL_APPS_SCRIPT_DISINI") {
-            errorMsg.innerText = "URL Apps Script belum diisi di dalam file index.html.";
+            errorMsg.innerText = "https://script.google.com/macros/s/AKfycbxuFVbarE-4JH2-qKlCmnZZHAWc2fXg4gfYy92X5mizRrAprRLw7r-YbwSIdimw85e-/exec";
             return;
         }
 
