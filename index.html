@@ -149,7 +149,7 @@
 
     <!-- HALAMAN HASIL ABSENSI -->
     <div id="dashboard-section">
-        <h2>Absensi Harian (Fingerprint)</h2>
+        <h2>Rekap Absensi Harian (Fingerprint)</h2>
         <div class="profile-box">
             <strong>NIK:</strong> <span id="disp-nik"></span><br>
             <strong>Nama:</strong> <span id="disp-nama"></span><br>
@@ -179,7 +179,7 @@
 
 <script>
     // GANTI DENGAN URL WEB APP GOOGLE APPS SCRIPT ANDA (DIAKHIRI /exec)
-    const SCRIPT_URL = "TEMPEL_URL_APPS_SCRIPT_DISINI";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxuFVbarE-4JH2-qKlCmnZZHAWc2fXg4gfYy92X5mizRrAprRLw7r-YbwSIdimw85e-/exec";
 
     function cekAbsensi() {
         const nik = document.getElementById("nik").value.trim();
@@ -192,7 +192,7 @@
         }
 
         if (!SCRIPT_URL || SCRIPT_URL === "TEMPEL_URL_APPS_SCRIPT_DISINI") {
-            errorMsg.innerText = "https://script.google.com/macros/s/AKfycbxuFVbarE-4JH2-qKlCmnZZHAWc2fXg4gfYy92X5mizRrAprRLw7r-YbwSIdimw85e-/exec";
+            errorMsg.innerText = "URL Apps Script belum diisi di dalam file index.html.";
             return;
         }
 
